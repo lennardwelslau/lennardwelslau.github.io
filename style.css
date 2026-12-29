@@ -170,6 +170,13 @@ nav.scrolled .nav-links a.active { color: #fff; border-bottom-color: #fff; }
 .about-description p { margin: 0 0 .8em; }
 .about-description a { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
 
+/* ------------------------------------------------------------------ news */
+
+.news { font-size: .95em; }
+.news li { display: flex; gap: 1.2em; padding: .3em 0; line-height: 1.45; }
+.news-date { flex: 0 0 4.8em; color: var(--muted); white-space: nowrap; }
+.news a { text-underline-offset: 2px; }
+
 /* --------------------------------------------------------------- headings */
 
 h2 {
